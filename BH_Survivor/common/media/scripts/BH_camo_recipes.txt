@@ -1,0 +1,139 @@
+module BH
+{
+    imports { Base }
+
+    craftRecipe BHCraftPlasma
+    {
+        timedAction = Making,
+        time = 160,
+        tags = InHandCraft,
+        category = Survivalist,
+        needToBeLearn = false,
+        xpAward = Butchering:10,
+        inputs
+        {
+            item 1 [BH.BHOrgan],
+            item 1 tags[base:sharpknife] mode:keep flags[MayDegradeLight],
+        }
+        outputs
+        {
+            item 1 BH.BHBloodPlasma,
+        }
+    }
+
+    craftRecipe BHCraftTincture
+    {
+        timedAction = Making,
+        time = 160,
+        tags = InHandCraft,
+        category = Survivalist,
+        needToBeLearn = false,
+        xpAward = Cooking:10,
+        inputs
+        {
+            item 1 [BH.BHBloodPlasma],
+            item 1 [Base.Disinfectant],
+        }
+        outputs
+        {
+            item 1 BH.BHTincture,
+        }
+    }
+
+    craftRecipe BHCraftVial
+    {
+        timedAction = Making,
+        time = 160,
+        tags = InHandCraft,
+        category = Survivalist,
+        needToBeLearn = false,
+        xpAward = Glassmaking:10,
+        inputs
+        {
+            item 2 [Base.BrokenGlass],
+        }
+        outputs
+        {
+            item 1 BH.BHVialEmpty,
+        }
+    }
+
+    craftRecipe BHCraftVialCap
+    {
+        timedAction = Making,
+        time = 160,
+        tags = InHandCraft,
+        category = Survivalist,
+        needToBeLearn = false,
+        xpAward = Blacksmith:10,
+        inputs
+        {
+            item 1 [Base.ScrapMetal],
+        }
+        outputs
+        {
+            item 1 BH.BHVialCap,
+        }
+    }
+
+    craftRecipe BHCraftAmpouleT1
+    {
+        timedAction = Making,
+        time = 160,
+        tags = InHandCraft,
+        category = Survivalist,
+        needToBeLearn = true,
+        xpAward = BH_BloodCamo:15,
+        inputs
+        {
+            item 1 [BH.BHTincture],
+            item 1 [BH.BHVialEmpty],
+            item 1 [BH.BHVialCap],
+        }
+        outputs
+        {
+            item 1 BH.BHAmpouleT1,
+        }
+    }
+
+    craftRecipe BHCraftAmpouleT2
+    {
+        timedAction = Making,
+        time = 160,
+        tags = InHandCraft,
+        category = Survivalist,
+        needToBeLearn = true,
+        xpAward = BH_BloodCamo:30,
+        inputs
+        {
+            item 2 [BH.BHTincture],
+            item 1 [BH.BHVialEmpty],
+            item 1 [BH.BHVialCap],
+            item 1 [BH.BHGland],
+        }
+        outputs
+        {
+            item 1 BH.BHAmpouleT2,
+        }
+    }
+
+    craftRecipe BHCraftTopical
+    {
+        timedAction = Making,
+        time = 160,
+        tags = InHandCraft,
+        category = Survivalist,
+        needToBeLearn = true,
+        xpAward = BH_BloodCamo:20,
+        inputs
+        {
+            item 3 [BH.BHTincture],
+            item 1 [BH.BHVialEmpty],
+        }
+        outputs
+        {
+            item 1 BH.BHTopicalFlask,
+        }
+    }
+
+}

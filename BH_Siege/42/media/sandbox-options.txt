@@ -1,0 +1,28 @@
+VERSION = 1,
+
+option BH.SiegeMode { type = enum, numValues = 4, default = 3, page = BH_Siege, translation = BH_SiegeMode, valueTranslation = BH_SiegeMode, }
+option BH.SiegeIntensity { type = double, min = 0.2, max = 5, default = 1.0, page = BH_Siege, translation = BH_SiegeIntensity, }
+option BH.SiegeMinRage { type = integer, min = 1, max = 10, default = 2, page = BH_Siege, translation = BH_SiegeMinRage, }
+option BH.SiegeRaidScale { type = double, min = 0, max = 2, default = 1.0, page = BH_Siege, translation = BH_SiegeRaidScale, }
+option BH.SiegeScanRadius { type = integer, min = 10, max = 50, default = 25, page = BH_Siege, translation = BH_SiegeScanRadius, }
+option BH.SiegeBaseMinVital { type = integer, min = 1, max = 10, default = 3, page = BH_Siege, translation = BH_SiegeBaseMinVital, }
+option BH.SiegeAnimalCap { type = integer, min = 0, max = 30, default = 3, page = BH_Siege, translation = BH_SiegeAnimalCap, }
+option BH.SiegeSpareLast { type = boolean, default = true, page = BH_Siege, translation = BH_SiegeSpareLast, }
+option BH.SiegeCooldownHours { type = double, min = 0.01, max = 2, default = 0.15, page = BH_Siege, translation = BH_SiegeCooldownHours, }
+option BH.SiegeReach { type = integer, min = 20, max = 150, default = 70, page = BH_Siege, translation = BH_SiegeReach, }
+option BH.SiegeFireMode { type = enum, numValues = 3, default = 2, page = BH_Siege, translation = BH_SiegeFireMode, valueTranslation = BH_SiegeFireMode, }
+option BH.SiegeFireMinRage { type = integer, min = 1, max = 10, default = 6, page = BH_Siege, translation = BH_SiegeFireMinRage, }
+option BH.SiegeFireChance { type = integer, min = 0, max = 100, default = 40, page = BH_Siege, translation = BH_SiegeFireChance, }
+option BH.SiegeFireCooldownDays { type = integer, min = 0, max = 30, default = 3, page = BH_Siege, translation = BH_SiegeFireCooldownDays, }
+option BH.SiegeFireEnergy { type = integer, min = 100, max = 2000, default = 500, page = BH_Siege, translation = BH_SiegeFireEnergy, }
+option BH.SiegeSignature { type = boolean, default = true, page = BH_Siege, translation = BH_SiegeSignature, }
+option BH.SiegeBloodType { type = integer, min = 0, max = 20, default = 3, page = BH_Siege, translation = BH_SiegeBloodType, }
+option BH.SiegeHitStyle { type = enum, numValues = 3, default = 1, page = BH_Siege, translation = BH_SiegeHitStyle, valueTranslation = BH_SiegeHitStyle, }
+option BH.SiegeStrikeDamage { type = integer, min = 1, max = 50, default = 8, page = BH_Siege, translation = BH_SiegeStrikeDamage, }
+option BH.SiegeThumpTarget { type = boolean, default = false, page = BH_Siege, translation = BH_SiegeThumpTarget, }
+option BH.SiegeAreaMode { type = enum, numValues = 3, default = 2, page = BH_Siege, translation = BH_SiegeAreaMode, valueTranslation = BH_SiegeAreaMode, }
+option BH.SiegeAreaFalloff { type = integer, min = 10, max = 100, default = 60, page = BH_Siege, translation = BH_SiegeAreaFalloff, }
+option BH.SiegeSizeFromTier { type = boolean, default = true, page = BH_Siege, translation = BH_SiegeSizeFromTier, }
+option BH.SiegeBloodTile { type = string, default = -, page = BH_Siege, translation = BH_SiegeBloodTile, }
+option BH.SiegeBloodVariants { type = integer, min = 1, max = 16, default = 4, page = BH_Siege, translation = BH_SiegeBloodVariants, }
+option BH.SiegeBloodDays { type = integer, min = 1, max = 60, default = 7, page = BH_Siege, translation = BH_SiegeBloodDays, }

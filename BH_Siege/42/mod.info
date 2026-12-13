@@ -1,0 +1,10 @@
+name=BH - Cerco
+id=BH_Siege
+author=Jonnathan Vidal
+modversion=1.11
+versionMin=42.22
+description=Cacadores atraidos pelo Blood-Rage sabotam a base autossustentavel: animais, plantacoes, veiculos, gerador, fogao, coletores, composteira e galinheiros.
+description=<LINE>Requer: Blood-Hound, BH - Colonias. Usa o nivel de Blood-Rage de BH - Sobrevivente.
+poster=poster.png
+icon=icon.png
+require=\BH_Core,\BH_Colonies

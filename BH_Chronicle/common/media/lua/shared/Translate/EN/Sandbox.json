@@ -1,0 +1,15 @@
+{
+  "Sandbox_BH_Chronicle": "BH - Cronica",
+  "Sandbox_BH_GuideLevel": "Nivel de orientacao do diario",
+  "Sandbox_BH_GuideLevel_option1": "Completo",
+  "Sandbox_BH_GuideLevel_option2": "Minimo",
+  "Sandbox_BH_GuideLevel_option3": "Nenhum",
+  "Sandbox_BH_OnboardScope": "Escopo da integracao inicial",
+  "Sandbox_BH_OnboardScope_option1": "Jogador",
+  "Sandbox_BH_OnboardScope_option2": "Grupo",
+  "Sandbox_BH_OnboardScope_option3": "Servidor",
+  "Sandbox_BH_OnboardFallbackDays": "Dias ate o documento de reserva",
+  "Sandbox_BH_MarkerStage": "Estagio em que as tocas passam a ter marcador",
+  "Sandbox_BH_SceneDistance": "Distancia para o oficial aparecer (tiles)",
+  "Sandbox_BH_OfficerWanderHours": "Tempo do oficial vagando (horas)"
+}

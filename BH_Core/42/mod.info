@@ -1,0 +1,9 @@
+name=Blood-Hound
+id=BH_Core
+author=Jonnathan Vidal
+modversion=1.11
+versionMin=42.22
+description=Base do Blood-Hound (BH): eventos, dados salvos, migracoes e diagnostico.
+description=<LINE>Instale com os mods <LINE>BH - Colonias, BH - Cronica, BH - Sobrevivente e BH - Militar.
+poster=poster.png
+icon=icon.png

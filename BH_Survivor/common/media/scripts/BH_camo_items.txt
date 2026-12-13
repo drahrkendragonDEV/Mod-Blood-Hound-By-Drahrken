@@ -1,0 +1,77 @@
+module BH
+{
+    imports { Base }
+
+    item BHBloodPlasma
+    {
+        ItemType = base:normal,
+        DisplayName = Plasma de BH,
+        Weight = 0.3,
+        Icon = Bone,
+    }
+
+    item BHTincture
+    {
+        ItemType = base:normal,
+        DisplayName = Tintura Sanguinea,
+        Weight = 0.3,
+        Icon = Pills,
+    }
+
+    item BHVialEmpty
+    {
+        ItemType = base:normal,
+        DisplayName = Frasco de Vidro Selavel,
+        Weight = 0.2,
+        Icon = Bottle,
+    }
+
+    item BHVialCap
+    {
+        ItemType = base:normal,
+        DisplayName = Selo de Metal,
+        Weight = 0.1,
+        Icon = Bone,
+    }
+
+    item BHAmpouleT1
+    {
+        ItemType = base:normal,
+        DisplayName = Ampola Inicial,
+        Weight = 0.2,
+        Icon = Pills,
+    }
+
+    item BHAmpouleT2
+    {
+        ItemType = base:normal,
+        DisplayName = Ampola Sanguinea,
+        Weight = 0.2,
+        Icon = Pills,
+    }
+
+    item BHTopicalFlask
+    {
+        ItemType = base:normal,
+        DisplayName = Frasco Topico,
+        Weight = 0.5,
+        Icon = Pills,
+    }
+
+    item DocCamoFormula2
+    {
+        ItemType = base:literature,
+        DisplayName = Formula: Ampola Sanguinea,
+        Weight = 0.1,
+        Icon = Paper,
+    }
+
+    item DocCamoTopical
+    {
+        ItemType = base:literature,
+        DisplayName = Formula: Aplicacao Topica,
+        Weight = 0.1,
+        Icon = Paper,
+    }
+
+}

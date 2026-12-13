@@ -1,0 +1,27 @@
+VERSION = 1,
+
+option BH.RageGain { type = double, min = 0.1, max = 10, default = 1.0, page = BH_Survivor, translation = BH_RageGain, }
+option BH.ShareMode { type = enum, numValues = 4, default = 1, page = BH_Survivor, translation = BH_ShareMode, valueTranslation = BH_ShareMode, }
+option BH.ClearMode { type = enum, numValues = 2, default = 1, page = BH_Survivor, translation = BH_ClearMode, valueTranslation = BH_ClearMode, }
+option BH.AssistRadius { type = integer, min = 5, max = 60, default = 25, page = BH_Survivor, translation = BH_AssistRadius, }
+option BH.AssistFactor { type = double, min = 0, max = 1, default = 0.5, page = BH_Survivor, translation = BH_AssistFactor, }
+option BH.AssistLesserChance { type = double, min = 0, max = 1, default = 0.35, page = BH_Survivor, translation = BH_AssistLesserChance, }
+option BH.RageEffects { type = boolean, default = true, page = BH_Survivor, translation = BH_RageEffects, }
+option BH.ScentEnabled { type = boolean, default = true, page = BH_Survivor, translation = BH_ScentEnabled, }
+option BH.ToxinPerHit { type = double, min = 1, max = 50, default = 8, page = BH_Survivor, translation = BH_ToxinPerHit, }
+option BH.ToxinDecay { type = double, min = 0, max = 5, default = 0.5, page = BH_Survivor, translation = BH_ToxinDecay, }
+option BH.BHCancelKnox { type = boolean, default = true, page = BH_Survivor, translation = BH_BHCancelKnox, }
+option BH.CamoMutationRate { type = double, min = 0, max = 5, default = 1.0, page = BH_Camo, translation = BH_CamoMutationRate, }
+option BH.CamoBaseDoses { type = integer, min = 1, max = 10, default = 2, page = BH_Camo, translation = BH_CamoBaseDoses, }
+option BH.CamoDosesPerLevel { type = integer, min = 0, max = 6, default = 2, page = BH_Camo, translation = BH_CamoDosesPerLevel, }
+option BH.CamoMaxDoses { type = integer, min = 2, max = 30, default = 12, page = BH_Camo, translation = BH_CamoMaxDoses, }
+option BH.CamoResistGain { type = double, min = 0, max = 3, default = 1.0, page = BH_Camo, translation = BH_CamoResistGain, }
+option BH.CamoLethalOverdose { type = boolean, default = true, page = BH_Camo, translation = BH_CamoLethalOverdose, }
+option BH.CamoLethalOver { type = integer, min = 2, max = 10, default = 3, page = BH_Camo, translation = BH_CamoLethalOver, }
+option BH.CamoLethalHours { type = double, min = 0.5, max = 12, default = 3.0, page = BH_Camo, translation = BH_CamoLethalHours, }
+option BH.CamoFirstHours { type = double, min = 4, max = 96, default = 28.0, page = BH_Camo, translation = BH_CamoFirstHours, }
+option BH.CamoNearDeathHours { type = double, min = 0.25, max = 6, default = 1.0, page = BH_Camo, translation = BH_CamoNearDeathHours, }
+option BH.CamoRecoverHours { type = double, min = 0.25, max = 6, default = 1.0, page = BH_Camo, translation = BH_CamoRecoverHours, }
+option BH.HostInfectionEnabled { type = boolean, default = true, page = BH_Survivor, translation = BH_HostInfectionEnabled, }
+option BH.HostInfectionHours { type = integer, min = 6, max = 168, default = 36, page = BH_Survivor, translation = BH_HostInfectionHours, }
+option BH.HostInfectionChance { type = integer, min = 0, max = 100, default = 60, page = BH_Survivor, translation = BH_HostInfectionChance, }

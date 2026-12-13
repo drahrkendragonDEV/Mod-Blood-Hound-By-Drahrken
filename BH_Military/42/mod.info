@@ -1,0 +1,10 @@
+name=BH - Militar
+id=BH_Military
+author=Jonnathan Vidal
+modversion=1.11
+versionMin=42.22
+description=O oficial e a faccao militar: dossie, vigilancia, ofertas e contratos.
+description=<LINE>Requer: Blood-Hound, BH - Cronica.
+poster=poster.png
+icon=icon.png
+require=\BH_Core,\BH_Chronicle

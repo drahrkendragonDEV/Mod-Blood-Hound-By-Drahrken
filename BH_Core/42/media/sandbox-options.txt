@@ -1,0 +1,3 @@
+VERSION = 1,
+
+option BH.DebugLog { type = boolean, default = false, page = BH_Core, translation = BH_DebugLog, }

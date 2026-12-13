@@ -1,0 +1,7 @@
+VERSION = 1,
+
+option BH.OfficerBudgetPerHour { type = double, min = 0.05, max = 2, default = 0.25, page = BH_Military, translation = BH_OfficerBudgetPerHour, }
+option BH.OfficerAlwaysWatching { type = boolean, default = false, page = BH_Military, translation = BH_OfficerAlwaysWatching, }
+option BH.OfficerOfferEnabled { type = boolean, default = true, page = BH_Military, translation = BH_OfficerOfferEnabled, }
+option BH.OfficerContractHours { type = integer, min = 12, max = 240, default = 72, page = BH_Military, translation = BH_OfficerContractHours, }
+option BH.OfficerContractOrgans { type = integer, min = 1, max = 30, default = 5, page = BH_Military, translation = BH_OfficerContractOrgans, }

@@ -1,0 +1,8 @@
+VERSION = 1,
+
+option BH.GuideLevel { type = enum, numValues = 3, default = 1, page = BH_Chronicle, translation = BH_GuideLevel, valueTranslation = BH_GuideLevel, }
+option BH.OnboardScope { type = enum, numValues = 3, default = 2, page = BH_Chronicle, translation = BH_OnboardScope, valueTranslation = BH_OnboardScope, }
+option BH.OnboardFallbackDays { type = integer, min = 1, max = 60, default = 3, page = BH_Chronicle, translation = BH_OnboardFallbackDays, }
+option BH.MarkerStage { type = integer, min = 1, max = 9, default = 5, page = BH_Chronicle, translation = BH_MarkerStage, }
+option BH.SceneDistance { type = integer, min = 10, max = 100, default = 30, page = BH_Chronicle, translation = BH_SceneDistance, }
+option BH.OfficerWanderHours { type = double, min = 0.1, max = 4, default = 0.4, page = BH_Chronicle, translation = BH_OfficerWanderHours, }
