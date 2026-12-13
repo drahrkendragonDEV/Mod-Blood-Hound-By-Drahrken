@@ -1,0 +1,10 @@
+name=BH - Colonias
+id=BH_Colonies
+author=Jonnathan Vidal
+modversion=1.11
+versionMin=42.22
+description=Tocas, colonias, rainhas, Blood Hunter, ecologia, odor de cadaveres e territorio.
+description=<LINE>Requer: Blood-Hound.
+poster=poster.png
+icon=icon.png
+require=\BH_Core

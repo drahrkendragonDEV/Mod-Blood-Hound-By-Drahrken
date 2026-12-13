@@ -1,0 +1,75 @@
+VERSION = 1,
+
+option BH.MaxActive { type = integer, min = 5, max = 500, default = 60, page = BH_Colonies, translation = BH_MaxActive, }
+option BH.HealthMult { type = double, min = 0.1, max = 20, default = 3.0, page = BH_Colonies, translation = BH_HealthMult, }
+option BH.GrowthMult { type = double, min = 0.1, max = 10, default = 1.0, page = BH_Colonies, translation = BH_GrowthMult, }
+option BH.MaxPerPlayer { type = integer, min = 5, max = 200, default = 40, page = BH_Colonies, translation = BH_MaxPerPlayer, }
+option BH.PupMatureHours { type = integer, min = 1, max = 500, default = 48, page = BH_Colonies, translation = BH_PupMatureHours, }
+option BH.CarrionChance { type = double, min = 0, max = 1, default = 0.1, page = BH_Colonies, translation = BH_CarrionChance, }
+option BH.UpkeepRate { type = double, min = 0, max = 2, default = 0.15, page = BH_Colonies, translation = BH_UpkeepRate, }
+option BH.NightDetectMult { type = double, min = 1, max = 3, default = 1.4, page = BH_Colonies, translation = BH_NightDetectMult, }
+option BH.NightSpawnMult { type = double, min = 1, max = 3, default = 1.3, page = BH_Colonies, translation = BH_NightSpawnMult, }
+option BH.RaidBaseChance { type = double, min = 0, max = 1, default = 0.05, page = BH_Colonies, translation = BH_RaidBaseChance, }
+option BH.RaidFloorChance { type = double, min = 0, max = 1, default = 0.01, page = BH_Colonies, translation = BH_RaidFloorChance, }
+option BH.RaidMaxSize { type = integer, min = 1, max = 200, default = 30, page = BH_Colonies, translation = BH_RaidMaxSize, }
+option BH.RaidWaveSize { type = integer, min = 1, max = 30, default = 5, page = BH_Colonies, translation = BH_RaidWaveSize, }
+option BH.RampDays { type = integer, min = 1, max = 120, default = 21, page = BH_Colonies, translation = BH_RampDays, }
+option BH.MigrationMinDays { type = integer, min = 1, max = 365, default = 20, page = BH_Colonies, translation = BH_MigrationMinDays, }
+option BH.MigrationMaxDays { type = integer, min = 1, max = 365, default = 45, page = BH_Colonies, translation = BH_MigrationMaxDays, }
+option BH.NomadMode { type = enum, numValues = 4, default = 2, page = BH_Colonies, translation = BH_NomadMode, valueTranslation = BH_NomadMode, }
+option BH.CampaignEnabled { type = boolean, default = true, page = BH_Colonies, translation = BH_CampaignEnabled, }
+option BH.TierUpHours { type = integer, min = 1, max = 2000, default = 240, page = BH_Colonies, translation = BH_TierUpHours, }
+option BH.CocoonHours { type = integer, min = 1, max = 2000, default = 336, page = BH_Colonies, translation = BH_CocoonHours, }
+option BH.CocoonAccelPerLoss { type = double, min = 0, max = 2, default = 0.35, page = BH_Colonies, translation = BH_CocoonAccelPerLoss, }
+option BH.ColonyDistance { type = integer, min = 100, max = 1500, default = 350, page = BH_Colonies, translation = BH_ColonyDistance, }
+option BH.AlphaRebirthHours { type = integer, min = 1, max = 1000, default = 72, page = BH_Colonies, translation = BH_AlphaRebirthHours, }
+option BH.AlphaPermanentRebirth { type = boolean, default = true, page = BH_Colonies, translation = BH_AlphaPermanentRebirth, }
+option BH.AlphaMaxScale { type = double, min = 1, max = 20, default = 6, page = BH_Colonies, translation = BH_AlphaMaxScale, }
+option BH.AlphaSacrificeCost { type = integer, min = 50, max = 5000, default = 600, page = BH_Colonies, translation = BH_AlphaSacrificeCost, }
+option BH.AlphaCostPerCycle { type = integer, min = 0, max = 2000, default = 150, page = BH_Colonies, translation = BH_AlphaCostPerCycle, }
+option BH.RitualMinutes { type = integer, min = 1, max = 600, default = 90, page = BH_Colonies, translation = BH_RitualMinutes, }
+option BH.SacrificeRetryHours { type = integer, min = 1, max = 1000, default = 96, page = BH_Colonies, translation = BH_SacrificeRetryHours, }
+option BH.MigrantEnabled { type = boolean, default = true, page = BH_Colonies, translation = BH_MigrantEnabled, }
+option BH.MigrantCheckHours { type = integer, min = 1, max = 720, default = 48, page = BH_Colonies, translation = BH_MigrantCheckHours, }
+option BH.MigrantBaseChance { type = double, min = 0, max = 1, default = 0.08, page = BH_Colonies, translation = BH_MigrantBaseChance, }
+option BH.MigrantMaxCampaigns { type = integer, min = 1, max = 20, default = 3, page = BH_Colonies, translation = BH_MigrantMaxCampaigns, }
+option BH.MigrantMinPlayerDist { type = integer, min = 100, max = 2000, default = 500, page = BH_Colonies, translation = BH_MigrantMinPlayerDist, }
+option BH.MigrantProtectDays { type = integer, min = 0, max = 180, default = 14, page = BH_Colonies, translation = BH_MigrantProtectDays, }
+option BH.OdorEnabled { type = boolean, default = true, page = BH_Odor, translation = BH_OdorEnabled, }
+option BH.OdorMaxRadius { type = integer, min = 20, max = 300, default = 100, page = BH_Odor, translation = BH_OdorMaxRadius, }
+option BH.OdorBurnMult { type = double, min = 1, max = 4, default = 2.0, page = BH_Odor, translation = BH_OdorBurnMult, }
+option BH.CorpseOdorHours { type = integer, min = 6, max = 720, default = 72, page = BH_Odor, translation = BH_CorpseOdorHours, }
+option BH.BurnedOdorHours { type = integer, min = 6, max = 720, default = 48, page = BH_Odor, translation = BH_BurnedOdorHours, }
+option BH.OdorMinDragged { type = integer, min = 2, max = 100, default = 10, page = BH_Odor, translation = BH_OdorMinDragged, }
+option BH.OdorKeepMin { type = integer, min = 1, max = 50, default = 5, page = BH_Odor, translation = BH_OdorKeepMin, }
+option BH.OdorMinPile { type = integer, min = 2, max = 100, default = 10, page = BH_Odor, translation = BH_OdorMinPile, }
+option BH.OdorLoadCap { type = integer, min = 5, max = 100, default = 20, page = BH_Odor, translation = BH_OdorLoadCap, }
+option BH.OdorArmMinutes { type = integer, min = 1, max = 60, default = 10, page = BH_Odor, translation = BH_OdorArmMinutes, }
+option BH.OdorDissectHours { type = double, min = 0.05, max = 24, default = 1.0, page = BH_Odor, translation = BH_OdorDissectHours, }
+option BH.OdorDissectCooldownHours { type = double, min = 0, max = 48, default = 2.0, page = BH_Odor, translation = BH_OdorDissectCooldownHours, }
+option BH.OdorColonyCellRange { type = integer, min = 0, max = 2, default = 0, page = BH_Odor, translation = BH_OdorColonyCellRange, }
+option BH.OdorTeleport { type = boolean, default = true, page = BH_Odor, translation = BH_OdorTeleport, }
+option BH.OdorHideDist { type = integer, min = 20, max = 150, default = 60, page = BH_Odor, translation = BH_OdorHideDist, }
+option BH.OdorTeleMinDist { type = integer, min = 30, max = 400, default = 80, page = BH_Odor, translation = BH_OdorTeleMinDist, }
+option BH.OdorTeleLeaveRadius { type = integer, min = 3, max = 40, default = 12, page = BH_Odor, translation = BH_OdorTeleLeaveRadius, }
+option BH.OdorTeleArrival { type = integer, min = 30, max = 150, default = 60, page = BH_Odor, translation = BH_OdorTeleArrival, }
+option BH.OdorTeleReturnMin { type = integer, min = 10, max = 150, default = 30, page = BH_Odor, translation = BH_OdorTeleReturnMin, }
+option BH.OdorMaxCollectors { type = integer, min = 1, max = 20, default = 4, page = BH_Odor, translation = BH_OdorMaxCollectors, }
+option BH.TerritoryEnabled { type = boolean, default = true, page = BH_Odor, translation = BH_TerritoryEnabled, }
+option BH.TerritoryWaterMask { type = double, min = 0.1, max = 1, default = 0.6, page = BH_Odor, translation = BH_TerritoryWaterMask, }
+option BH.TerritoryDetectSpeed { type = double, min = 0.2, max = 5, default = 1.0, page = BH_Odor, translation = BH_TerritoryDetectSpeed, }
+option BH.TerritoryHysteresis { type = integer, min = 0, max = 20, default = 5, page = BH_Odor, translation = BH_TerritoryHysteresis, }
+option BH.TerritorySpawnNeedsAwareness { type = boolean, default = false, page = BH_Odor, translation = BH_TerritorySpawnNeedsAwareness, }
+option BH.QueenSlamEnabled { type = boolean, default = true, page = BH_Colonies, translation = BH_QueenSlamEnabled, }
+option BH.QueenSlamLength { type = integer, min = 1, max = 10, default = 5, page = BH_Colonies, translation = BH_QueenSlamLength, }
+option BH.QueenSlamWidth { type = integer, min = 1, max = 5, default = 1, page = BH_Colonies, translation = BH_QueenSlamWidth, }
+option BH.QueenSlamCooldownHours { type = double, min = 0.02, max = 6, default = 0.25, page = BH_Colonies, translation = BH_QueenSlamCooldownHours, }
+option BH.QueenSlamPlayers { type = enum, numValues = 2, default = 1, page = BH_Colonies, translation = BH_QueenSlamPlayers, valueTranslation = BH_QueenSlamPlayers, }
+option BH.QueenSlamStructures { type = enum, numValues = 3, default = 3, page = BH_Colonies, translation = BH_QueenSlamStructures, valueTranslation = BH_QueenSlamStructures, }
+option BH.ScoutFleeEnabled { type = boolean, default = true, page = BH_Colonies, translation = BH_ScoutFleeEnabled, }
+option BH.ScoutFleeDistance { type = integer, min = 6, max = 30, default = 14, page = BH_Colonies, translation = BH_ScoutFleeDistance, }
+option BH.ScoutFleeRun { type = integer, min = 4, max = 10, default = 6, page = BH_Colonies, translation = BH_ScoutFleeRun, }
+option BH.ScoutObstacleMin { type = integer, min = 1, max = 14, default = 2, page = BH_Colonies, translation = BH_ScoutObstacleMin, }
+option BH.ScoutAttackMs { type = integer, min = 200, max = 2000, default = 600, page = BH_Colonies, translation = BH_ScoutAttackMs, }
+option BH.ScoutCutAfter { type = integer, min = 2, max = 5, default = 2, page = BH_Colonies, translation = BH_ScoutCutAfter, }
+option BH.ScoutShoveKills { type = integer, min = 1, max = 10, default = 3, page = BH_Colonies, translation = BH_ScoutShoveKills, }

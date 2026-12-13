@@ -1,0 +1,10 @@
+name=BH - Hospedeiros
+id=BH_Hosts
+author=Jonnathan Vidal
+modversion=1.11
+versionMin=42.22
+description=Zumbis Knox infectados pela biomassa BH: portador, colonizado, rompido, colosso e o Bruto unico.
+description=<LINE>Requer: Blood-Hound, BH - Colonias.
+poster=poster.png
+icon=icon.png
+require=\BH_Core,\BH_Colonies

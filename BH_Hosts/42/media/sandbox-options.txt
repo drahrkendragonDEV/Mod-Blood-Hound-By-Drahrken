@@ -1,0 +1,24 @@
+VERSION = 1,
+
+option BH.HostEnabled { type = boolean, default = true, page = BH_Hosts, translation = BH_HostEnabled, }
+option BH.HostRatio { type = integer, min = 2, max = 50, default = 10, page = BH_Hosts, translation = BH_HostRatio, }
+option BH.HostRegionRadius { type = integer, min = 20, max = 200, default = 60, page = BH_Hosts, translation = BH_HostRegionRadius, }
+option BH.HostFeedMinutes { type = integer, min = 1, max = 30, default = 3, page = BH_Hosts, translation = BH_HostFeedMinutes, }
+option BH.HostLureRadius { type = integer, min = 5, max = 60, default = 25, page = BH_Hosts, translation = BH_HostLureRadius, }
+option BH.HostRemainsHours { type = integer, min = 1, max = 72, default = 24, page = BH_Hosts, translation = BH_HostRemainsHours, }
+option BH.HostRemainsCap { type = integer, min = 5, max = 100, default = 30, page = BH_Hosts, translation = BH_HostRemainsCap, }
+option BH.InfestedPerDen { type = integer, min = 0, max = 10, default = 1, page = BH_Hosts, translation = BH_InfestedPerDen, }
+option BH.InfestedMinTier { type = integer, min = 1, max = 5, default = 2, page = BH_Hosts, translation = BH_InfestedMinTier, }
+option BH.HostSeedChance { type = integer, min = 0, max = 100, default = 0, page = BH_Hosts, translation = BH_HostSeedChance, }
+option BH.HostSpawnChance { type = integer, min = 0, max = 100, default = 0, page = BH_Hosts, translation = BH_HostSpawnChance, }
+option BH.HostCapPerDen { type = integer, min = 1, max = 20, default = 2, page = BH_Hosts, translation = BH_HostCapPerDen, }
+option BH.HostEvolveCost { type = double, min = 0.1, max = 10, default = 1.0, page = BH_Hosts, translation = BH_HostEvolveCost, }
+option BH.HostHealthMult { type = double, min = 0.5, max = 10, default = 1.0, page = BH_Hosts, translation = BH_HostHealthMult, }
+option BH.HostBurstBiomass { type = integer, min = 0, max = 50, default = 6, page = BH_Hosts, translation = BH_HostBurstBiomass, }
+option BH.HostBruteRespawnDays { type = integer, min = 0, max = 90, default = 0, page = BH_Hosts, translation = BH_HostBruteRespawnDays, }
+option BH.HostBruteLostHours { type = integer, min = 12, max = 240, default = 48, page = BH_Hosts, translation = BH_HostBruteLostHours, }
+option BH.HostVisuals { type = boolean, default = false, page = BH_Hosts, translation = BH_HostVisuals, }
+option BH.HostIgnoreOutfits { type = string, default = -, page = BH_Hosts, translation = BH_HostIgnoreOutfits, }
+option BH.HostStandardOnly { type = boolean, default = true, page = BH_Hosts, translation = BH_HostStandardOnly, }
+option BH.HostStandardExtra { type = string, default = -, page = BH_Hosts, translation = BH_HostStandardExtra, }
+option BH.HostReanimate { type = enum, numValues = 7, default = 1, page = BH_Hosts, translation = BH_HostReanimate, valueTranslation = BH_HostReanimate, }

@@ -1,0 +1,10 @@
+name=BH - Fauna
+id=BH_Fauna
+author=Jonnathan Vidal
+modversion=1.11
+versionMin=42.22
+description=Pacote so dos BHs: ecologia, hospedeiros, cerco a base, itens e habilidades. Sem oficial, diario nem missoes militares.
+description=<LINE>Ativa automaticamente: Blood-Hound, BH - Colonias, BH - Sobrevivente, BH - Hospedeiros, BH - Cerco e BH - Arte.
+poster=poster.png
+icon=icon.png
+require=\BH_Core,\BH_Colonies,\BH_Survivor,\BH_Hosts,\BH_Siege,\BH_Assets

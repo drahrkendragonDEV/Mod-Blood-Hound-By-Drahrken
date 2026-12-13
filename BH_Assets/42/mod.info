@@ -1,0 +1,10 @@
+name=BH - Arte
+id=BH_Assets
+author=Jonnathan Vidal
+modversion=1.11
+versionMin=42.22
+description=Modelos, texturas, sons e icones do Blood-Hound (em construcao).
+description=<LINE>Requer: Blood-Hound.
+poster=poster.png
+icon=icon.png
+require=\BH_Core
